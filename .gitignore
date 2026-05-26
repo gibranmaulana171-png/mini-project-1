@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+pesantren-monitor/node_modules/
+
+# Build output
+pesantren-monitor/dist/
+pesantren-monitor/.vite-temp/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
